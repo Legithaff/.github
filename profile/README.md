@@ -21,7 +21,7 @@ Designed to make Arch installation more approachable through a guided interface,
 
 > Project in development.
 
-### 🔄 System L-Updater
+### 🔄 [System L-Updater](https://github.com/Legithaff/system-linux-updater)
 A Linux system update and maintenance application.
 
 A graphical approach to system updates, package management, distribution-aware operations, and maintenance workflows.
@@ -31,6 +31,7 @@ A local web development environment manager.
 
 Manage web servers, PHP, databases, local websites, virtual hosts, services, and development environments through a graphical interface.
 
+> Project in development.
 ---
 
 ## 💡 Our Philosophy
