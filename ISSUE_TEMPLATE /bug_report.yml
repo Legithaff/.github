@@ -1,46 +1,33 @@
-name: Bug report
-description: Report a problem or unexpected behavior.
-title: "[BUG] "
-labels: ["bug"]
+
+name: Bug Report
+description: Report a bug or unexpected behavior in a Legithaff project.
+title: "[Bug]: "
 body:
   - type: markdown
     attributes:
       value: |
-        Thank you for reporting a problem!
-        Please provide enough information to reproduce it.
+        Thank you for taking the time to report a problem!
+        Please provide as much detail as possible so we can investigate it.
 
-  - type: input
-    id: version
+  - type: textarea
+    id: summary
     attributes:
-      label: Application version
-      placeholder: "e.g. 1.0.0"
-    validations:
-      required: true
-
-  - type: input
-    id: os
-    attributes:
-      label: Operating system and version
-      placeholder: "e.g. Arch Linux, Debian 12"
+      label: Bug description
+      description: Describe the problem clearly and briefly.
+      placeholder: What happened?
     validations:
       required: true
 
   - type: textarea
-    id: description
-    attributes:
-      label: Problem description
-      description: What happened?
-    validations:
-      required: true
-
-  - type: textarea
-    id: reproduce
+    id: reproduction
     attributes:
       label: Steps to reproduce
+      description: Explain how we can reproduce the problem.
       placeholder: |
-        1. Open the application
-        2. Select ...
-        3. Observe the problem
+        1. Open the application...
+        2. Navigate to...
+        3. Perform...
+        4. Observe the problem...
     validations:
       required: true
 
@@ -48,13 +35,38 @@ body:
     id: expected
     attributes:
       label: Expected behavior
+      description: What did you expect to happen?
     validations:
       required: true
+
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual behavior
+      description: What happened instead?
+    validations:
+      required: true
+
+  - type: textarea
+    id: environment
+    attributes:
+      label: Environment
+      description: Provide relevant system and project information.
+      placeholder: |
+        Project version:
+        Linux distribution:
+        Distribution version:
+        Desktop environment:
+        Kernel version:
+        Other relevant details:
+    validations:
+      required: false
 
   - type: textarea
     id: logs
     attributes:
       label: Logs and additional information
-      description: Remove passwords, tokens and other sensitive information.
+      description: Paste relevant logs, error messages, or attach screenshots.
+      render: text
     validations:
       required: false
