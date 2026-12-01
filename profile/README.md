@@ -1,3 +1,9 @@
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Legithaff/.github/main/profile/legithaff-linux-toolkit-banner.png"
+       alt="Legithaff Linux Toolkit"
+       width="100%">
+</p>
+
 # 🐧 Legithaff Linux Toolkit
 
 **Build · Manage · Automate**
