@@ -48,7 +48,7 @@ We believe Linux can be powerful without being unnecessarily difficult.
 
 ## 🛠️ Technology
 
-Our projects use technologies suited to their purpose, including:
+In our projects, we use technologies adapted to their purpose, including these are mostly:
 
 `Linux` · `Go` · `Python` · `PHP` · `JavaScript` · `Wails` · `GTK` · `Qt`
 
