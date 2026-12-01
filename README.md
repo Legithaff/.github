@@ -14,7 +14,7 @@ These files help maintain consistent contribution guidelines, security policies,
 | `SECURITY.md` | Security reporting policy |
 | `SUPPORT.md` | Support information |
 | `PULL_REQUEST_TEMPLATE.md` | Default Pull Request template |
-| `.github/ISSUE_TEMPLATE/` | Default issue forms |
+| `ISSUE_TEMPLATE/` | Default issue forms |
 
 ## About Legithaff Linux Toolkit
 
