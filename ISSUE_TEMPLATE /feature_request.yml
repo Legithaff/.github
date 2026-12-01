@@ -1,21 +1,28 @@
-name: Feature request
-description: Suggest an improvement or new feature.
-title: "[FEATURE] "
-labels: ["enhancement"]
+name: Feature Request
+description: Suggest a new feature or improvement for a Legithaff project.
+title: "[Feature]: "
 body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for sharing your idea!
+        We welcome suggestions that improve our projects and the Linux ecosystem.
+
   - type: textarea
     id: problem
     attributes:
-      label: What problem should this feature solve?
-      description: Describe the situation or limitation.
+      label: Problem or motivation
+      description: What problem would this feature solve?
+      placeholder: Describe the situation or limitation.
     validations:
       required: true
 
   - type: textarea
-    id: solution
+    id: proposal
     attributes:
       label: Proposed solution
-      description: Describe how you imagine this feature working.
+      description: Describe the feature or improvement you would like to see.
+      placeholder: Explain how you imagine it working.
     validations:
       required: true
 
@@ -23,12 +30,14 @@ body:
     id: alternatives
     attributes:
       label: Alternatives considered
+      description: Have you considered any alternative solutions?
     validations:
       required: false
 
   - type: textarea
-    id: context
+    id: additional
     attributes:
       label: Additional context
+      description: Add examples, screenshots, references, or other useful information.
     validations:
       required: false
